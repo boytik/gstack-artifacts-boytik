@@ -7,3 +7,4 @@
 {"skill":"verify","event":"started","branch":"main","session":"11184-1795088070-54345425","ts":"2026-11-19T11:34:30.462Z"}
 {"skill":"verify","event":"completed","branch":"main","outcome":"success","duration_s":"22","session":"11184-1795088070-54345425","ts":"2026-11-19T11:34:52.184Z"}
 {"skill":"verify","event":"started","branch":"feat/cogs-manual-raw-price","session":"4492-1795938123-d691b864","ts":"2026-11-29T07:42:04.220Z"}
+{"skill":"verify","event":"completed","branch":"feat/cogs-manual-raw-price","outcome":"success","duration_s":"20","session":"4492-1795938123-d691b864","ts":"2026-11-29T07:42:23.609Z"}
