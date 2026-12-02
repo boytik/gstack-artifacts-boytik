@@ -9,3 +9,4 @@
 {"skill":"verify","event":"started","branch":"feat/cogs-manual-raw-price","session":"4492-1795938123-d691b864","ts":"2026-11-29T07:42:04.220Z"}
 {"skill":"verify","event":"completed","branch":"feat/cogs-manual-raw-price","outcome":"success","duration_s":"20","session":"4492-1795938123-d691b864","ts":"2026-11-29T07:42:23.609Z"}
 {"skill":"verify","event":"started","branch":"main","session":"90659-1796184985-9a7fb5b2","ts":"2026-12-02T04:16:25.525Z"}
+{"skill":"verify","event":"completed","branch":"main","outcome":"abort","duration_s":"0","session":"","ts":"2026-12-02T04:16:41.122Z"}
