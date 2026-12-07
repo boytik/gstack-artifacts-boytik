@@ -14,3 +14,6 @@
 {"skill":"verify","event":"started","branch":"main","session":"7059-1796569485-170e3b4e","ts":"2026-12-06T15:04:46.104Z"}
 {"skill":"verify","event":"started","branch":"main","session":"7059-1796569495-ac47ddda","ts":"2026-12-06T15:04:55.394Z"}
 {"skill":"verify","event":"completed","branch":"main","outcome":"success","duration_s":"25","session":"7059-1796569474-dad1b4fa","ts":"2026-12-06T15:04:59.403Z"}
+{"skill":"verify","event":"completed","branch":"main","outcome":"unknown","source":"stop-hook","session":"7059-1796569485-170e3b4e","ts":"2026-12-06T15:05:49.318Z"}
+{"skill":"verify","event":"completed","branch":"main","outcome":"unknown","source":"stop-hook","session":"7059-1796569495-ac47ddda","ts":"2026-12-06T15:05:49.318Z"}
+{"skill":"verify","event":"started","branch":"main","session":"1506-1796632199-1228ccdb","ts":"2026-12-07T08:29:59.985Z"}
