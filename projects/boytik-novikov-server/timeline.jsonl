@@ -22,3 +22,5 @@
 {"skill":"verify","event":"completed","branch":"master","outcome":"success","duration_s":"28","session":"19969-1796478317-7a0a9b20","ts":"2026-12-05T13:45:45.828Z"}
 {"skill":"verify","event":"started","branch":"master","session":"55267-1796761259-441bd8a8","ts":"2026-12-08T20:20:59.794Z"}
 {"skill":"verify","event":"started","branch":"master","session":"55267-1796761269-8b08bc6c","ts":"2026-12-08T20:21:10.191Z"}
+{"skill":"verify","event":"completed","branch":"master","outcome":"unknown","source":"stop-hook","session":"55267-1796761259-441bd8a8","ts":"2026-12-08T20:22:39.892Z"}
+{"skill":"verify","event":"completed","branch":"master","outcome":"unknown","source":"stop-hook","session":"55267-1796761269-8b08bc6c","ts":"2026-12-08T20:22:39.892Z"}
