@@ -13,3 +13,4 @@
 {"skill":"verify","event":"completed","branch":"main","outcome":"unknown","source":"stop-hook","session":"90659-1796184985-9a7fb5b2","ts":"2026-12-02T04:17:19.284Z"}
 {"skill":"verify","event":"started","branch":"main","session":"28499-1796740535-d4dae2fb","ts":"2026-12-08T14:35:35.864Z"}
 {"skill":"verify","event":"completed","branch":"main","outcome":"abort","duration_s":"15","session":"28499-1796740535-d4dae2fb","ts":"2026-12-08T14:35:50.202Z"}
+{"skill":"verify","event":"started","branch":"feat/cogs-own-areas","session":"64141-1796987052-c45b88a4","ts":"2026-12-11T11:04:13.175Z"}
