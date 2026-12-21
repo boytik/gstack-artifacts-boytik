@@ -19,3 +19,4 @@
 {"skill":"verify","event":"started","branch":"main","session":"10230-1797278720-64a8daec","ts":"2026-12-14T20:05:20.722Z"}
 {"skill":"verify","event":"completed","branch":"fix/marketing-penalties-ozon-content","outcome":"success","duration_s":"198","session":"10230-1797278720-64a8daec","ts":"2026-12-14T20:08:38.829Z"}
 {"skill":"verify","event":"started","branch":"feat/label-spelling","session":"91816-1797869043-114f49c3","ts":"2026-12-21T16:04:04.149Z"}
+{"skill":"verify","event":"completed","branch":"feat/label-spelling","outcome":"abort","duration_s":"18","session":"91816-1797869043-114f49c3","ts":"2026-12-21T16:04:21.780Z"}
