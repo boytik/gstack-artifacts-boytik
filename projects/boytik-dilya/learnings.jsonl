@@ -1,0 +1,1 @@
+{"skill":"verify","type":"operational","key":"dilya-pytest","insight":"dilya: tests run from server/ with PYTHONPATH=. uv run --with-requirements requirements.txt --with pytest --with httpx pytest -q (system python has no pytest)","confidence":9,"source":"observed","ts":"2026-12-21T18:03:15.812Z","trusted":false}
