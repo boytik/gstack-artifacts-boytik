@@ -23,3 +23,4 @@
 {"skill":"make-pdf","event":"started","branch":"main","session":"6652-1798218931-1ff66d34","ts":"2026-12-25T17:15:31.337Z"}
 {"skill":"make-pdf","event":"started","branch":"main","session":"6652-1798218942-c91f6939","ts":"2026-12-25T17:15:42.951Z"}
 {"skill":"make-pdf","event":"started","branch":"main","session":"6652-1798218950-adfdc206","ts":"2026-12-25T17:15:50.611Z"}
+{"skill":"make-pdf","event":"completed","branch":"main","outcome":"success","duration_s":"101","session":"6652-1798218931-1ff66d34","ts":"2026-12-25T17:17:12.874Z"}
