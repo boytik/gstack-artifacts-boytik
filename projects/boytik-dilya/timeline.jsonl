@@ -27,3 +27,4 @@
 {"skill":"make-pdf","event":"completed","branch":"main","outcome":"unknown","source":"stop-hook","session":"6652-1798218942-c91f6939","ts":"2026-12-25T17:17:24.778Z"}
 {"skill":"make-pdf","event":"completed","branch":"main","outcome":"unknown","source":"stop-hook","session":"6652-1798218950-adfdc206","ts":"2026-12-25T17:17:24.778Z"}
 {"skill":"verify","event":"started","branch":"main","session":"3536-1798278634-53a6c996","ts":"2026-12-26T09:50:35.008Z"}
+{"skill":"verify","event":"completed","branch":"main","outcome":"success","duration_s":"17","session":"3536-1798278634-53a6c996","ts":"2026-12-26T09:50:51.282Z"}
