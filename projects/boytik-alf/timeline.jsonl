@@ -9,3 +9,4 @@
 {"skill":"verify","event":"started","branch":"main","session":"4391-1798822101-45383fa8","ts":"2027-01-01T16:48:52.635Z"}
 {"skill":"verify","event":"completed","branch":"main","outcome":"success","duration_s":"297","session":"4391-1798822101-45383fa8","ts":"2027-01-01T16:53:18.281Z"}
 {"skill":"verify","event":"started","branch":"main","session":"4391-1798828307-4989f4e8","ts":"2027-01-01T18:31:47.631Z"}
+{"skill":"verify","event":"completed","branch":"main","outcome":"unknown","source":"stop-hook","session":"4391-1798828307-4989f4e8","ts":"2027-01-01T18:31:57.867Z"}
