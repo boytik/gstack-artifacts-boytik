@@ -28,3 +28,4 @@
 {"skill":"verify","event":"completed","branch":"fix/ozon-distribution-memory","outcome":"unknown","source":"stop-hook","session":"96843-1798571341-b4010071","ts":"2026-12-29T19:11:28.761Z"}
 {"skill":"verify","event":"started","branch":"fix/onec-sync-queue","session":"96550-1798874630-09930333","ts":"2027-01-02T07:23:51.076Z"}
 {"skill":"verify","event":"completed","branch":"fix/onec-sync-queue","outcome":"unknown","duration_s":"98","session":"96550-1798874630-09930333","ts":"2027-01-02T07:25:28.918Z"}
+{"skill":"verify","event":"started","branch":"fix/ozon-fbs-sync-isolated","session":"4962-1798910447-1e384bf5","ts":"2027-01-02T17:20:48.145Z"}
